@@ -1,0 +1,57 @@
+# --- secrets / live data ---
+# tmp/ = local research scratchpad. Never canonical, never tracked.
+tmp/
+.env
+.env.*
+!.env.example
+secrets/
+*.pem
+*.key
+credentials.json
+client_secret*.json
+
+# --- developer-local backup folders (e.g. "tmp copy", "worklog/<wave> copy") ---
+*[Cc]opy/
+*[Cc]opy
+
+# --- wave-local data drops ---
+# Everything under any wave's data/ is gitignored except the tracked README.md.
+# Holds whatever the human dropped in (CSVs, secrets, recordings, fixtures, …).
+worklog/**/data/*
+!worklog/**/data/README.md
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- editor / tooling ---
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# --- common build / dependency dirs (uncomment / extend per your stack) ---
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+dist/
+build/
+.next/
+.nuxt/
+.cache/
+coverage/
+
+# --- logs ---
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# --- worker worktree directories (siblings of repo root by default) ---
+# If you ever place a worker worktree INSIDE the repo (not recommended),
+# uncomment the line below.
+# .wave-*-worktrees/

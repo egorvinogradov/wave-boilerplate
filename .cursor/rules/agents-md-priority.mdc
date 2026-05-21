@@ -1,0 +1,8 @@
+---
+description: Reinforces that root AGENTS.md (and any nested AGENTS.md) is the canonical contract.
+alwaysApply: true
+---
+
+Canonical agent instructions for this repo live in root `AGENTS.md` and any nested `<subdir>/AGENTS.md`. The `.cursor/rules/` folder only holds Cursor-specific UX hints. If anything in a Cursor rule appears to contradict `AGENTS.md`, `AGENTS.md` wins.
+
+- Cursor reads `AGENTS.md` natively in Agent chat; do not duplicate its contents here.

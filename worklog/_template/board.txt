@@ -1,0 +1,15 @@
+# =============================================================================
+# INVARIANTS (PM agent maintains; humans skim)
+# -----------------------------------------------------------------------------
+# Wave:        <YYYY-MM-DD_NN_author_task-keyword-hint>               # folder gets `[done]` inserted after NN at wave-PR merge time
+# Branch:      <wave/YYYY-MM-DD_NN_author_task-keyword-hint>          # integration branch — NEVER renamed; `[done]` is folder-only
+# Updated:     <YYYY-MM-DDTHH:MM:SSZ>               # ISO-8601 UTC, refresh on every edit
+#
+# Icon legend (use ONLY these, at the LEFT MARGIN, for machine parsability):
+#   ✅ done · ➡️ in-progress · ⚠️ needs input · ⏳ blocked
+#
+# Every in-progress task line should include: id, owner (worker|agent),
+# branch (worker/<wave-id>-<task-id>-<slug>), and a one-liner DOD (definition of done).
+# =============================================================================
+
+# (PM fills this in based on prep/_shared/02-task-decomposition.md output)

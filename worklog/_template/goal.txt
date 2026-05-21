@@ -1,0 +1,18 @@
+# =============================================================================
+# goal.txt — wave intent (human-authored, immutable for the duration of wave).
+# =============================================================================
+#
+# Optional front-matter slots (fill any that apply; delete the rest):
+#
+#   owner:               # e.g. alex (matches your tracked roster, NOT a gitignored personal file)
+#   integration_branch:  # e.g. wave/2026-05-12_01_alex_dark-mode-toggle
+#   deploy_target:       # one of: none | staging | prod (default: none)
+#   success_definition:  # 1 line — what "done" looks like for THIS wave
+#   status:              # active | archived (default: active)
+#
+# Then write the wave goal in plain prose below this comment block.
+# Recommended length: 5–25 lines. Cover: business problem, scope, non-goals,
+# any pointer to prep/<topic>/questions.txt where the detailed asks live.
+# Voice-dictated bullets are fine; the PM agent will normalize.
+# =============================================================================
+
